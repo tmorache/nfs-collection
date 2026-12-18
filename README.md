@@ -4,7 +4,7 @@ An unofficial Need for Speed launcher and offline encyclopedia by **IncidentElec
 
 > **No games, ports, or original game files are included.** The encyclopedia and wallpapers work on their own. To play a game, install a compatible Vita port and supply the required files from your own copy of that game.
 
-**[Download NFS Collection 1.1.0 (.vpk)](https://github.com/tmorache/nfs-collection/releases/download/v1.1.0/NFS-Collection-1.1.0.vpk)** · [Release notes](https://github.com/tmorache/nfs-collection/releases/tag/v1.1.0) · [VitaDB](https://www.rinnegatamante.eu/vitadb/#/info/2026) · Also on VitaForge
+**[Download NFS Collection 1.2.0 (.vpk)](https://github.com/tmorache/nfs-collection/releases/download/v1.2.0/NFS-Collection-1.2.0.vpk)** · [Release notes](https://github.com/tmorache/nfs-collection/releases/tag/v1.2.0) · [VitaDB](https://www.rinnegatamante.eu/vitadb/#/info/2026) · [PSVitaAlive](https://vegettosan.github.io/PSVitaAlive/app.html?title_id=NFSCOLHUB) · Also on VitaForge
 
 ## Screenshots
 
@@ -17,15 +17,18 @@ An unofficial Need for Speed launcher and offline encyclopedia by **IncidentElec
 
 ## What’s inside
 
-- **Four game pages.** Press D-pad Up or Down to cycle through four wallpapers per game. The launcher remembers your pick.
+- **Four game pages.** Press D-pad Up or Down to cycle through each game’s wallpapers. The launcher remembers your pick.
+- **Visible Games.** Use **Select → Settings → Visible Games** to choose which titles appear on the main pages and in the encyclopedia.
+- **Music from installed games.** Use **Select → Music Setup** to play soundtracks from compatible game files already on your Vita. No music is bundled.
 - **Car encyclopedia.** Search and filter cars, browse in career unlock order, and compare stock in-game ratings.
+- **Underground race routes.** Open **Tracks** in the Underground encyclopedia to search routes and see where they appear in career mode.
 - **Upgrade Unlocks.** Look up performance and visual upgrades by career progress or by part. Unresolved or conflicting requirements are flagged.
 
 ## Get started
 
-1. On a homebrew-enabled PS Vita, install `NFS-Collection-1.1.0.vpk` with VitaShell. To browse the encyclopedia or wallpapers, that's all you need.
+1. On a homebrew-enabled PS Vita, install `NFS-Collection-1.2.0.vpk` with VitaShell. To browse the encyclopedia or wallpapers, that's all you need.
 2. To play a game, pick **one** port for that title below. Follow its developer's instructions for the VPK, original game files, and any prerequisites. Different ports can require different editions or patches.
-3. Open the port from its **own Vita home-screen (LiveArea) bubble** first. Once it runs on its own, open that game's page in NFS Collection, press **Select**, and choose the installed port. Then use **Play**.
+3. Open the port from its **own Vita home-screen (LiveArea) bubble** first. Then open NFS Collection. If there’s no saved link and only one known port matches, the launcher links it automatically. Otherwise, press **Select → Game Ports** to rescan or choose an installed port. Then use **Play**.
 
 ### Game ports and setup guides
 
@@ -43,8 +46,8 @@ These are independent projects. The links go to the port developers’ instructi
 ## If a game won’t launch
 
 - **It doesn’t open from its own Vita bubble:** Check the port developer’s instructions for the required edition, data folder, and dependencies. The launcher does not install or configure the port.
-- **It opens on its own, but the picker says “Could not read installed apps” or can’t find it:** [Open an issue](https://github.com/tmorache/nfs-collection/issues/new) with the exact port name and version, the game page you selected, and what happens when you launch the port directly. Please don’t attach original game files.
-- **Unsure which NFS Collection build you installed?** Open **Select → About** and look for **1.1.0**. VitaShell may show the internal app version **01.92** for title ID `NFSCOLHUB`. The current GitHub download is the unsuffixed `NFS-Collection-1.1.0.vpk`; a [SHA-256 checksum](https://github.com/tmorache/nfs-collection/releases/download/v1.1.0/SHA256SUMS.txt) is available.
+- **It opens on its own, but NFS Collection can’t find it:** Try **Select → Game Ports → Rescan**, then **Link an Installed App**. If the picker still can’t find it or says “Could not read installed apps,” [open an issue](https://github.com/tmorache/nfs-collection/issues/new) with your launcher version, the exact port name and version, the game page and error message, and what happens when you launch the port directly. Please don’t attach original game files.
+- **Unsure which NFS Collection build you installed?** Open **Select → About** and look for **1.2.0**. VitaShell may show the internal app version **02.35** for title ID `NFSCOLHUB`. The GitHub release includes a [SHA-256 checksum](https://github.com/tmorache/nfs-collection/releases/download/v1.2.0/SHA256SUMS.txt) is available.
 
 ## Credits
 
